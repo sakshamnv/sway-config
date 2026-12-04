@@ -125,7 +125,7 @@ exec wl-paste --type image --watch cliphist store
 bindsym $mod+c exec cliphist list | fuzzel --dmenu | cliphist decode | wl-copy
 
 # terminal
-bindsym $mod+Return exec $termc
+bindsym $mod+Return exec $term
 
 # launcher
 bindsym $mod+d exec $menu
