@@ -37,7 +37,7 @@ while true; do
     # Airplane Mode
     air_str=""
     if command -v rfkill &>/dev/null && rfkill list all 2>/dev/null | grep -q "Soft blocked: yes"; then
-        air_str="AIRPLANE "
+        air_str="AIRPLANE MODE "
     fi
 
     # Storage
